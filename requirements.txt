@@ -1,0 +1,7 @@
+
+#PyQt6
+pandas
+weasyprint
+bcrypt
+matplotlib
+openpyxl

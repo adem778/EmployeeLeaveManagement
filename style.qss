@@ -1,0 +1,182 @@
+/* --- General Styles --- */
+QWidget {
+    font-family: "Cairo", sans-serif; /* Primary font */
+    font-size: 14px;
+    color: #333; /* Dark gray for text */
+}
+
+QMainWindow, QDialog {
+    background-color: #f4f6f9; /* Light gray-blue background */
+}
+
+/* --- Header (#header) --- */
+#header {
+    background-color: #c82333; /* Main red color */
+}
+
+/* --- Sidebar (#sidebar) --- */
+#sidebar {
+    background-color: #343a40; /* Dark sidebar */
+}
+
+#sidebar QPushButton {
+    background-color: transparent;
+    color: #f8f9fa; /* Light text */
+    border: none;
+    padding: 12px 20px;
+    border-radius: 5px;
+    text-align: left; /* Align text to the left */
+    font-weight: bold;
+}
+
+#sidebar QPushButton:hover {
+    background-color: #495057; /* Slightly lighter on hover */
+}
+
+#sidebar QPushButton:checked {
+    background-color: #c82333; /* Red for active button */
+}
+
+/* --- Content Area (#content_stack) --- */
+#content_stack > QWidget {
+    background-color: #ffffff; /* White background for content pages */
+    border-radius: 8px;
+}
+
+/* --- Buttons --- */
+QPushButton {
+    background-color: #c82333; /* Main red color */
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+QPushButton:hover {
+    background-color: #a21b29; /* Darker red on hover */
+}
+
+QPushButton:pressed {
+    background-color: #8b1722; /* Even darker when pressed */
+}
+
+/* --- Input Fields --- */
+QLineEdit, QComboBox, QDateEdit, QSpinBox {
+    padding: 8px;
+    border: 1px solid #ced4da; /* Light gray border */
+    border-radius: 4px;
+    background-color: #ffffff;
+    color: #333;
+    /* Set selection colors for all input fields */
+    selection-background-color: #ffeb3b; /* Bright Yellow */
+    selection-color: #000000; /* Black */
+}
+
+/* --- Specific Button Styles --- */
+QPushButton#dept_pos_button {
+    padding: 10px;
+    text-align: center;
+}
+
+
+QLineEdit:focus, QComboBox:focus, QDateEdit:focus, QSpinBox:focus {
+    border-color: #80bdff; /* Blue border on focus */
+    outline: 0;
+}
+
+/* Style for selected text in input fields */
+QLineEdit::selection {
+    background-color: #ffeb3b; /* Bright Yellow */
+    color: #000000; /* Black */
+}
+
+/* --- ComboBox Dropdown --- */
+QComboBox QAbstractItemView {
+    background-color: #ffffff; /* White background for the dropdown list */
+    color: #333; /* Dark text */
+    selection-background-color: #007bff; /* Blue selection background */
+    selection-color: #ffffff; /* White selection text */
+}
+
+/* --- Tables --- */
+QTableView {
+    border: 1px solid #dee2e6;
+    border-radius: 5px;
+    gridline-color: #dee2e6;
+    background-color: #ffffff;
+    color: #333;
+    alternate-background-color: #ffffff; /* Ensure no alternating colors */
+}
+
+QTableView::item:selected {
+    background-color: #007bff; /* A strong blue for selection */
+    color: #ffffff; /* White text for selected item */
+}
+
+QTableView::item:hover {
+    background-color: #f0f0f0; /* A light grey for hover */
+}
+
+QHeaderView::section {
+    background-color: #e9ecef; /* Light gray header */
+    padding: 8px;
+    border: none;
+    border-bottom: 2px solid #c82333; /* Red accent line */
+    font-weight: bold;
+}
+
+/* --- Other Widgets --- */
+QGroupBox {
+    border: 1px solid #dee2e6;
+    border-radius: 5px;
+    margin-top: 1em;
+    padding: 15px;
+}
+
+QGroupBox::title {
+    subcontrol-origin: margin;
+    subcontrol-position: top center;
+    padding: 0 10px;
+    background-color: #f4f6f9;
+}
+
+QLabel#value_label {
+    color: #c82333; /* Red for important values */
+}
+
+QFrame#info_card {
+    background-color: #ffffff;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    padding: 15px;
+}
+
+/* --- Notification Styles --- */
+#notificationFrame {
+    background-color: #f4f6f9; /* Light gray-blue, same as app background */
+    border-radius: 8px;
+    border: 1px solid #dee2e6; /* A light border */
+}
+
+#notificationTitle {
+    font-weight: bold;
+    color: #333;
+}
+
+#notificationMessage {
+    color: #555;
+}
+
+#notificationCloseButton {
+    background-color: transparent;
+    color: #999;
+    border: none;
+    font-size: 20px;
+    font-weight: bold;
+    padding: 0px 5px;
+}
+
+#notificationCloseButton:hover {
+    color: #c82333; /* Main red color on hover */
+}
