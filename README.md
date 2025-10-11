@@ -1,174 +1,119 @@
 
-# 🧠 نظام إدارة إجازات الموظفين | Employee Leave Management System
+# نظام إدارة إجازات الموظفين
 
-## 🇸🇦 الوصف بالعربية
+برنامج مكتبي شامل لإدارة بيانات الموظفين، وتتبع الإجازات، وحساب الأرصدة، وإنشاء التقارير بكفاءة ودقة. مصمم خصيصًا للشركات الصغيرة والمتوسطة وأقسام الموارد البشرية.
 
-### 🧩 1. نظرة عامة على المشروع
-
-نظام **إدارة إجازات الموظفين** هو تطبيق مكتبي (Desktop Application) شامل ومصمم خصيصًا لإدارة بيانات الموظفين، وتتبع الإجازات، وحساب الأرصدة بكفاءة ودقة.
-تم تطويره كحل محلي (Standalone) يضمن **أمان وخصوصية البيانات** دون الحاجة إلى اتصال دائم بالإنترنت.
-
-يهدف هذا النظام إلى **تسهيل مهام الموارد البشرية** من خلال واجهة رسومية سهلة الاستخدام باللغة العربية،
-تُمكِّن المستخدم من إدارة الموظفين والإجازات والتقارير بضغطة زر.
+![Logo](assets/Images/CMS.png)
 
 ---
 
-### ⚙️ 2. المميزات الأساسية
+## ✨ المميزات الرئيسية (Features)
 
-* 🧭 **لوحة تحكم رئيسية:** عرض سريع للإحصائيات الهامة (عدد الموظفين، الإجازات الحالية، التنبيهات).
-* 👥 **إدارة الموظفين:** إضافة، تعديل، وحذف الموظفين مع سجل وظيفي كامل.
-* 🗓️ **إدارة الإجازات:** تسجيل الإجازات (سنوية، مرضية...) مع حساب تلقائي للرصيد.
-* 🏢 **الأقسام والمناصب:** تنظيم هيكل المؤسسة بشكل احترافي.
-* 📊 **التقارير:**
+- **لوحة تحكم شاملة:** عرض سريع للإحصائيات الحيوية (إجمالي الموظفين، الموظفون في إجازة، إلخ).
+- **إدارة الموظفين:** إضافة، تعديل، وحذف بيانات الموظفين مع سجل وظيفي كامل.
+- **نظام إجازات متقدم:** تسجيل وتتبع جميع أنواع الإجازات مع خصم تلقائي من الرصيد السنوي.
+- **إنشاء تقارير احترافية:** تصدير تقارير PDF فردية للموظفين وقوائم Excel جماعية.
+- **إدارة المستخدمين والصلاحيات:** نظام تسجيل دخول آمن بأدوار (مسؤول / مستخدم).
+- **النسخ الاحتياطي والاستعادة:** حماية بياناتك بسهولة عبر أداة مدمجة.
+- **واجهة عربية متكاملة:** تصميم يدعم اللغة العربية والتخطيط من اليمين إلى اليسار (RTL).
 
-  * إنشاء تقارير **PDF** فردية لكل موظف.
-  * تصدير بيانات الموظفين إلى **Excel**.
-* 🔐 **إدارة المستخدمين:** تسجيل دخول آمن مع صلاحيات (مدير / مستخدم).
-* 💾 **النسخ الاحتياطي والاستعادة:** لحماية البيانات من الضياع.
-* 🌐 **واجهة عربية بالكامل** مع دعم الاتجاه من اليمين إلى اليسار (RTL).
+## 💻 التقنيات المستخدمة (Tech Stack)
 
----
+- **لغة البرمجة:** Python
+- **واجهة المستخدم (GUI):** PyQt6
+- **قاعدة البيانات:** SQLite
+- **التعامل مع البيانات:** Pandas
+- **إنشاء التقارير:** WeasyPrint (PDF), OpenPyXL (Excel)
+- **الرسوم البيانية:** Matplotlib
+- **الأمان:** Bcrypt لتشفير كلمات المرور
 
-### 💻 3. التقنيات المستخدمة
+## 🚀 التثبيت والاستخدام (Installation & Usage)
 
-* **Python**
-* **PyQt6** لواجهة المستخدم
-* **SQLite** كقاعدة بيانات
-* **Pandas** لتصدير البيانات إلى Excel
-* **WeasyPrint** لتوليد تقارير PDF
-* **Matplotlib** للرسوم البيانية
-* **Bcrypt** لتشفير كلمات المرور
+1.  **تثبيت المتطلبات:**
+    ```bash
+    pip install -r requirements.txt
+    ```
+2.  **تشغيل التطبيق:**
+    ```bash
+    python main.py
+    ```
+3.  **تسجيل الدخول:** عند التشغيل لأول مرة، استخدم `admin` كاسم مستخدم و `admin` ككلمة مرور. سيُطلب منك تغييرها فورًا.
 
----
+## 💼 حالات الاستخدام (Use Cases)
 
-### 🚀 4. التثبيت والاستخدام
+- **الشركات الصغيرة والمتوسطة (SMEs):** لإدارة الموارد البشرية بكفاءة وبتكلفة منخفضة.
+- **أقسام الموارد البشرية:** لأتمتة المهام الروتينية وتقليل الأخطاء اليدوية.
+- **المؤسسات التي تتطلب خصوصية عالية:** حيث تبقى جميع البيانات مخزنة محليًا.
 
-1. قم بتثبيت المكتبات المطلوبة:
+## 💡 لماذا هذا المشروع قيّم؟ (Why It’s Valuable)
 
-   ```bash
-   pip install -r requirements.txt
-   ```
-2. قم بتشغيل التطبيق:
+- **حل متكامل ومستقل:** لا حاجة للاعتماد على خدمات خارجية أو اشتراكات شهرية.
+- **أمان وخصوصية:** جميع البيانات مخزنة على جهازك الخاص، مما يمنحك سيطرة كاملة.
+- **سهولة الاستخدام:** واجهة رسومية بسيطة ومصممة باللغة العربية لتناسب المستخدمين المحليين.
+- **قابل للتوسعة:** الكود منظم جيدًا، مما يسهل على المطورين إضافة ميزات جديدة.
 
-   ```bash
-   python main.py
-   ```
-3. عند التشغيل الأول، يتم إنشاء مستخدم افتراضي:
+## 🔒 الترخيص (License)
 
-   * اسم المستخدم: **admin**
-   * كلمة المرور: **admin**
-     (سيُطلب منك تغييرها فورًا لأسباب أمنية).
+هذا المشروع مرخص بموجب **MIT License**. انظر ملف `LICENSE` لمزيد من التفاصيل.
 
----
+-----------------------------------------------------------------------------------------------------------
+-----------------------------------------------------------------------------------------------------------
 
-### 💼 5. حالات الاستخدام
 
-* الشركات الصغيرة والمتوسطة (SMEs).
-* أقسام الموارد البشرية (HR).
-* المؤسسات الحكومية والخاصة التي تفضل حلولًا محلية.
-* المطورون الراغبون في تخصيص النظام أو البناء عليه.
 
----
+# Employee Leave Management System
 
-### 🧠 6. القيمة المضافة
+A comprehensive desktop application for efficiently managing employee data, tracking leaves, calculating balances, and generating reports. Designed specifically for SMEs and HR departments.
 
-* 🧩 **حل متكامل** يغطي جميع احتياجات إدارة الإجازات.
-* 🎯 **سهولة الاستخدام** بواجهة عربية كاملة.
-* 🔒 **أمان وخصوصية عالية** للبيانات المحلية.
-* ⚡ **كفاءة عالية** في حساب الإجازات وتتبع الموظفين.
-* 🧱 **قابل للتخصيص** لتوسيع الوظائف مستقبلاً.
+![Logo](assets/Images/CMS.png)
 
 ---
 
-### 🔒 7. الترخيص والحقوق
+## ✨ Features
 
-هذا المشروع مرخص بموجب **MIT License**.
-تم تطويره بواسطة **F.M.** — جميع الحقوق محفوظة.
+- **Comprehensive Dashboard:** Get a quick overview of vital stats (total employees, on-leave staff, etc.).
+- **Employee Management:** Add, edit, and delete employee records with a complete employment history.
+- **Advanced Leave System:** Log and track all types of leaves with automatic deduction from the annual balance.
+- **Professional Reporting:** Export individual employee PDF reports and collective Excel lists.
+- **User & Role Management:** Secure login system with roles (admin/user).
+- **Backup and Restore:** Easily protect your data with a built-in tool.
+- **Full Arabic UI:** Natively designed with Arabic language and RTL layout support.
 
----
+## 💻 Tech Stack
 
-## 🇬🇧 English Description
+- **Programming Language:** Python
+- **GUI Framework:** PyQt6
+- **Database:** SQLite
+- **Data Handling:** Pandas
+- **Report Generation:** WeasyPrint (PDF), OpenPyXL (Excel)
+- **Charting:** Matplotlib
+- **Security:** Bcrypt for password hashing
 
-### 🧩 1. Project Overview
+## 🚀 Installation & Usage
 
-**Employee Leave Management System** is a standalone desktop application designed to efficiently manage employee data, leave records, and balance calculations.
-It provides a secure, local solution that ensures **data privacy** and **reliable performance** without requiring a cloud connection.
+1.  **Install requirements:**
+    ```bash
+    pip install -r requirements.txt
+    ```
+2.  **Run the application:**
+    ```bash
+    python main.py
+    ```
+3.  **Login:** On first run, use `admin` as the username and `admin` as the password. You will be prompted to change it immediately.
 
-The system simplifies HR tasks with an **intuitive Arabic user interface**, enabling easy employee management, leave tracking, and professional reporting.
+## 💼 Use Cases
 
----
+- **Small to Medium Enterprises (SMEs):** To manage HR efficiently at a low cost.
+- **HR Departments:** To automate routine tasks and reduce manual errors.
+- **Privacy-Conscious Organizations:** Where all data needs to remain stored locally.
 
-### ⚙️ 2. Key Features
+## 💡 Why It’s Valuable
 
-* 🧭 **Dashboard:** Quick overview of employees, active leaves, and alerts.
-* 👥 **Employee Management:** Add, edit, or delete employees with detailed job history.
-* 🗓️ **Leave Management:** Register different types of leaves (annual, sick, etc.) with automatic balance calculations.
-* 🏢 **Departments & Positions:** Organize company structure efficiently.
-* 📊 **Reports:**
+- **All-in-One Standalone Solution:** No need to rely on external services or monthly subscriptions.
+- **Security & Privacy:** All data is stored on your own machine, giving you complete control.
+- **User-Friendly:** Simple GUI designed in Arabic to suit local users.
+- **Extensible:** The code is well-organized, making it easy for developers to add new features.
 
-  * Generate **PDF reports** per employee.
-  * Export full employee lists to **Excel**.
-* 🔐 **User Roles & Security:** Login system with admin/user privileges.
-* 💾 **Backup & Restore:** Built-in tool to secure and recover data.
-* 🌐 **Full Arabic UI** with RTL layout support.
+## 🔒 License
 
----
-
-### 💻 3. Technologies Used
-
-* Python
-* PyQt6 (GUI)
-* SQLite (Database)
-* Pandas (Excel Export)
-* WeasyPrint (PDF Reports)
-* Matplotlib (Charts)
-* Bcrypt (Password Encryption)
-
----
-
-### 🚀 4. Installation & Usage
-
-1. Install dependencies:
-
-   ```bash
-   pip install -r requirements.txt
-   ```
-2. Run the app:
-
-   ```bash
-   python main.py
-   ```
-3. Default login credentials:
-
-   * Username: **admin**
-   * Password: **admin**
-     (You’ll be prompted to change it for security reasons.)
-
----
-
-### 💼 5. Use Cases
-
-* Small and medium businesses (SMEs).
-* HR departments for internal leave tracking.
-* Private or public organizations preferring on-premise HR tools.
-* Developers seeking a customizable HR base project.
-
----
-
-### 🧠 6. Why It’s Valuable
-
-* Comprehensive all-in-one HR leave management solution.
-* Simple Arabic interface with logical workflow.
-* Secure local data storage (no external servers).
-* Accurate automation of leave balance calculations.
-* Clean, modular code structure for customization.
-
----
-
-### 🔒 7. License & Credits
-
-Licensed under the **MIT License**.
-Developed by **F.M.** — All rights reserved.
-
----
-
+This project is licensed under the **MIT License**. See the `LICENSE` file for details.
